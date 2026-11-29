@@ -76,7 +76,6 @@
 (function(){var v=document.querySelector('.bg-video video');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();
 
 document.querySelectorAll('.places figure').forEach(f => {
-  f.addEventListener('click', () => { const o = f.classList.contains('open'); document.querySelectorAll('.places figure.open').forEach(x => x.classList.remove('open')); if (!o) f.classList.add('open'); });
   f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f.click(); } });
 });
 (() => {

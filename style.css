@@ -276,3 +276,5 @@ html { scroll-padding-top: 84px; }
 .hero h1 em { font-style: normal; }
 /* On phones the page gutter is 20px, so the strip bleeds only that far */
 @media (max-width: 600px) { .places { margin-right: -20px; padding-right: 20px; } }
+/* On phones the bar spans the full width so the theme button sits on the right gutter */
+@media (max-width: 600px) { .topbar.wrap { width: auto; } .theme-toggle { justify-self: end; } }

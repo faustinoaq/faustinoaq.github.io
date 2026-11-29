@@ -278,3 +278,18 @@ html { scroll-padding-top: 84px; }
 @media (max-width: 600px) { .places { margin-right: -20px; padding-right: 20px; } }
 /* On phones the bar spans the full width so the theme button sits on the right gutter */
 @media (max-width: 600px) { .topbar.wrap { width: auto; } .theme-toggle { justify-self: end; } }
+
+/* Phones: a clean bar like the desktop one. No menu links, just the theme button;
+   the name fades in on scroll over a soft, feathered blur instead of a hard edge. */
+@media (max-width: 600px) {
+  .topbar { position: fixed; display: flex; min-height: 64px; padding-block: 0; gap: 0; background: none; border-bottom: 0; }
+  .topbar nav { display: none; }
+  .topbar .wordmark { opacity: 0; font-size: 18px; }
+  .topbar .theme-toggle { margin-left: auto; width: 32px; height: 32px; margin-right: -7px; border-color: transparent; }
+  .topbar::before, .topbar::after { content: ""; position: absolute; inset: 0 0 auto; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .5s var(--ease); }
+  .topbar::before { height: 120px; -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3); -webkit-mask-image: linear-gradient(#000 0 44px, transparent 120px); mask-image: linear-gradient(#000 0 44px, transparent 120px); }
+  .topbar::after { height: 150px; background: linear-gradient(color-mix(in srgb, var(--bg) 70%, transparent) 0 44px, transparent 150px); }
+  .topbar.is-scrolled { min-height: 64px; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom: 0; }
+  .topbar.is-scrolled::before, .topbar.is-scrolled::after, .topbar.is-scrolled .wordmark { opacity: 1; }
+  .hero { padding-top: 84px; }
+}

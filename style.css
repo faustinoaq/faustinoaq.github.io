@@ -293,3 +293,16 @@ html { scroll-padding-top: 84px; }
   .topbar.is-scrolled::before, .topbar.is-scrolled::after, .topbar.is-scrolled .wordmark { opacity: 1; }
   .hero { padding-top: 84px; }
 }
+
+/* Hero birds: a few faint silhouettes wander over the video and drift with the camera (main.js) */
+.birds { position: absolute; inset: 0; z-index: 1; color: #0b1218; opacity: .5; }
+:root[data-theme="dark"] .birds { color: #000; opacity: .6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .birds { color: #000; opacity: .6; } }
+.bird { position: absolute; left: 0; top: 0; will-change: transform; }
+.bird svg { display: block; width: 100%; height: auto; overflow: visible; fill: currentColor; }
+/* both wings hinge on the body, so they stay joined while they flap */
+.wing { transform-box: view-box; transform-origin: 20px 10px; animation: bird-flap var(--f, .8s) ease-in-out infinite alternate; }
+.wing--r { --dir: -1; }
+.bird.is-gliding .wing { animation-play-state: paused; }
+@keyframes bird-flap { from { transform: rotate(calc(var(--dir, 1) * 14deg)); } to { transform: rotate(calc(var(--dir, 1) * -24deg)) scaleY(.7); } }
+@media (prefers-reduced-motion: reduce) { .birds { display: none; } }

@@ -135,7 +135,7 @@ h1 em { color: var(--text); }
 .entries { border-top: 1px solid var(--line); }
 .entry { display: grid; grid-template-columns: 220px 1fr; gap: 36px; padding-block: 28px; border-bottom: 1px solid var(--line); }
 .entry-date { color: var(--muted); padding-top: 6px; }
-.entry h3 { font: 300 clamp(24px, 2.6vw, 32px)/1.2 var(--serif); letter-spacing: -.01em; white-space: nowrap; }
+.entry h3 { font: 300 clamp(24px, 2.6vw, 32px)/1.2 var(--serif); letter-spacing: -.01em; white-space: normal; text-wrap: balance; overflow-wrap: break-word; }
 .entry-org { color: var(--accent); font-size: 15px; margin-top: 4px; }
 .entry p:last-child { color: var(--muted); font-size: 16px; margin-top: 10px; max-width: 560px; }
 @media (max-width: 700px) { .entry { grid-template-columns: 1fr; gap: 8px; } }
@@ -274,3 +274,5 @@ html { scroll-padding-top: 84px; }
 
 /* The name is set upright, not in italics */
 .hero h1 em { font-style: normal; }
+/* On phones the page gutter is 20px, so the strip bleeds only that far */
+@media (max-width: 600px) { .places { margin-right: -20px; padding-right: 20px; } }

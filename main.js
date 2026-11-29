@@ -129,3 +129,56 @@ document.querySelectorAll('.places figure').forEach(f => {
   addEventListener('load', sync);
   sync();
 })();
+
+(() => {
+  'use strict';
+  // Pin the top bar once the hero name has scrolled away.
+  const bar = document.querySelector('.topbar');
+  if (!bar) return;
+  const onScroll = () => bar.classList.toggle('is-scrolled', window.scrollY > window.innerHeight * 0.55);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+})();
+(() => {
+  'use strict';
+  // CV links open a short summary modal; cv.html stays as the no-JS fallback.
+  const dlg = document.getElementById('cv');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  let opener = null;
+  document.querySelectorAll('a[data-cv]').forEach(a => a.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+    e.preventDefault();
+    opener = a;
+    dlg.showModal();
+    document.body.style.overflow = 'hidden';
+  }));
+  dlg.addEventListener('close', () => { document.body.style.overflow = ''; if (opener) opener.focus(); });
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
+})();
+(() => {
+  'use strict';
+  // Places: some photos have a short looping clip. The photo stays for reduced motion
+  // (and without JS); the clip only loads once the photo is close to the screen.
+  const imgs = [...document.querySelectorAll('img[data-video]')];
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!imgs.length || reduced.matches || !('IntersectionObserver' in window)) return;
+  const swap = img => {
+    const v = document.createElement('video');
+    v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true;
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+    v.setAttribute('aria-label', img.alt); v.setAttribute('role', 'img');
+    v.width = img.width; v.height = img.height;
+    v.poster = img.currentSrc || img.src;
+    v.src = img.dataset.video;
+    v.addEventListener('error', () => v.replaceWith(img));
+    img.replaceWith(v);
+    reduced.addEventListener('change', e => { if (e.matches) { v.pause(); v.replaceWith(img); } });
+  };
+  const io = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    io.unobserve(entry.target);
+    swap(entry.target);
+  }), { rootMargin: '300px' });
+  imgs.forEach(img => io.observe(img));
+})();

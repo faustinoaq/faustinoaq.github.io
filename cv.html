@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-@page { size: Letter; margin: 0.5in 0.7in; }
+@page { size: Letter; margin: 0.42in 0.7in; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #eef1f4; color: #111; font: 9.5pt/1.4 Inter, "Helvetica Neue", Arial, sans-serif; font-feature-settings: "cv11", "ss01"; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #eef1f4; color: #111; font: 9.4pt/1.38 Inter, "Helvetica Neue", Arial, sans-serif; font-feature-settings: "cv11", "ss01"; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .page { max-width: 8.5in; margin: 24px auto; padding: 0.6in 0.7in; background: #fff; box-shadow: 0 2px 18px rgb(0 0 0 / .12); }
 .tools { max-width: 8.5in; margin: 20px auto 0; display: flex; justify-content: space-between; font: 14px system-ui, sans-serif; padding: 0 4px; }
 .tools a { color: #0b3a6b; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; border-bottom: 1px solid transparent; }
@@ -21,7 +21,7 @@ h1 { margin: 0; font-size: 21pt; font-weight: 700; letter-spacing: -.025em; line
 .role { margin: 3px 0 0; color: #444; font-size: 10pt; }
 .contact { margin: 4px 0 0; color: #666; }
 .contact span { margin: 0 .45em; color: #999; }
-h2 { break-after: avoid; margin: 13px 0 7px; padding-bottom: 4px; border-bottom: 1px solid #cfcfcf; color: #444; font-size: 7.6pt; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; }
+h2 { break-after: avoid; margin: 12px 0 6px; padding-bottom: 4px; border-bottom: 1px solid #cfcfcf; color: #444; font-size: 7.6pt; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; }
 .item { margin-bottom: 9px; break-inside: avoid; }
 .item.tight { margin-bottom: 4px; }
 .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
@@ -31,6 +31,7 @@ h2 { break-after: avoid; margin: 13px 0 7px; padding-bottom: 4px; border-bottom:
 ul { margin: 3px 0 0; padding-left: 16px; } li { margin: 1px 0; padding-left: 2px; } li::marker { color: #555; }
 p { margin: 0 0 4px; }
 .skills { color: #333; }
+.nw { white-space: nowrap; }
 @media print { body { background: #fff; } .page { margin: 0; padding: 0; box-shadow: none; max-width: none; } .tools { display: none; } }
 @media (max-width: 700px) { .page { padding: 24px 18px; margin: 12px 0; } .row { flex-direction: column; gap: 0; } }
 </style>
@@ -40,8 +41,8 @@ p { margin: 0 0 4px; }
 <main class="page">
 <header>
 <h1>Faustino Aguilar</h1>
-<p class="role">Senior Software Engineer · Founder, Voypalante</p>
-<p class="contact">Panamá City, Panamá<span>·</span><a href="https://faustinoaq.github.io">faustinoaq.github.io</a><span>·</span><a href="https://www.linkedin.com/in/faustinoaq/">linkedin.com/in/faustinoaq</a><span>·</span><a href="https://github.com/faustinoaq">github.com/faustinoaq</a></p>
+<p class="role">Senior Software Engineer - Founder, Voypalante</p>
+<p class="contact">Panamá City, Panamá<span>-</span><a href="https://faustinoaq.github.io">faustinoaq.github.io</a><span>-</span><a href="https://www.linkedin.com/in/faustinoaq/">linkedin.com/in/faustinoaq</a><span>-</span><a href="https://github.com/faustinoaq">github.com/faustinoaq</a></p>
 </header>
 
 <h2>Professional Summary</h2>
@@ -49,37 +50,38 @@ p { margin: 0 0 4px; }
 
 <h2>Professional Experience</h2>
 <div class="item"><div class="row"><b>Senior Software Engineer</b><span class="when">Dec 2019 – Present</span></div>
-<div class="sub">Dell Technologies — Remote</div>
+<div class="sub">Dell Technologies, Remote</div>
 <ul><li>Build software and ML solutions that automate workflows and drive business value.</li><li>Automation and ML integrations for marketing operations.</li></ul></div>
-<div class="item"><div class="row"><b>Founder and Developer</b><span class="when">2022 – Present</span></div>
-<div class="sub">Voypalante — Panamá</div>
-<ul><li>Build and ship Sello, a private, encrypted journal, as a single developer across Android, iPhone and web, with coding agents.</li><li>Run Linux courses at moodle.voypalante.com.</li></ul></div>
-<div class="item"><div class="row"><b>Software Engineer Intern</b><span class="when">Feb – Mar 2018</span></div>
-<div class="sub">Canal de Panamá — Panamá</div>
+<div class="item"><div class="row"><b>Founder and Developer</b><span class="when">May 2022 – Present</span></div>
+<div class="sub">Voypalante, Panamá</div>
+<ul><li>Build and ship Sello, a private, encrypted journal, as a single developer across Android, iPhone and web.</li><li>Run Linux courses at moodle.voypalante.com</li></ul></div>
+<div class="item"><div class="row"><b>Software Engineer Intern</b><span class="when">Mar 2018</span></div>
+<div class="sub">Canal de Panamá, Panamá</div>
 <ul><li>Developed and supported software to improve internal operations.</li></ul></div>
 
 <h2>Education</h2>
 <div class="item"><div class="row"><b>Research in Software Engineering</b><span class="when">May 2023 – Aug 2025</span></div>
 <div class="sub">University of Illinois Urbana-Champaign</div>
 <ul><li>Published conference papers at ISCME ’23 and ACM ’24.</li></ul></div>
-<div class="item"><div class="row"><b>Computer Engineering</b><span class="when">2012 – 2017</span></div>
-<div class="sub">Universidad de Panamá</div></div>
+<div class="item"><div class="row"><b>Computer Engineering</b><span class="when">Jan 2012 – Dec 2017</span></div>
+<div class="sub">Universidad de Panamá</div>
+<ul><li>Published thesis research on SSBCV, simulating networks of low power devices with ns-3.</li></ul></div>
 
 <h2>Talks &amp; Teaching</h2>
-<div class="item tight"><div class="row"><span><b>Spec, agente, prueba, deploy: un solo dev, 3 plataformas</b> <span class="sub">— AmalIA Conf, Panamá</span></span><span class="when">Nov 2026</span></div></div>
-<div class="item tight"><div class="row"><span><b>AI for business</b> <span class="sub">— Dell Technologies workshop for media, Panamá</span></span><span class="when">Apr 2024</span></div></div>
-<div class="item tight"><div class="row"><span><b>Linux courses</b> <span class="sub">— Voypalante Moodle, UP Veraguas</span></span><span class="when">Feb 2023</span></div></div>
-<div class="item tight"><div class="row"><span><b>Developing a Framework with People from Around the World</b> <span class="sub">— Linux Week, FLOSS-Pa, UP Campus</span></span><span class="when">Oct 2018</span></div></div>
-<div class="item tight"><div class="row"><span><b>Distros Linux: ¿hay vida más allá de Ubuntu?</b> <span class="sub">— FLISoL, UTP La Chorrera</span></span><span class="when">Apr 2016</span></div></div>
+<div class="item tight"><div class="row"><span><b>Spec, agente, prueba, deploy: un solo dev, 3 plataformas</b> <span class="sub">- AmalIA Conf, Panamá</span></span><span class="when">Nov 2026</span></div></div>
+<div class="item tight"><div class="row"><span><b>AI for business</b> <span class="sub">- Dell Technologies workshop for media, Panamá</span></span><span class="when">Apr 2024</span></div></div>
+<div class="item tight"><div class="row"><span><b>Linux courses</b> <span class="sub">- Voypalante Moodle, UP Veraguas</span></span><span class="when">Feb 2023</span></div></div>
+<div class="item tight"><div class="row"><span><b>Developing a Framework with People from Around the World</b> <span class="sub">- Linux Week, FLOSS-Pa, UP Campus</span></span><span class="when">Oct 2018</span></div></div>
+<div class="item tight"><div class="row"><span><b>Distros Linux: ¿hay vida más allá de Ubuntu?</b> <span class="sub">- FLISoL, UTP La Chorrera</span></span><span class="when">Apr 2016</span></div></div>
 
 <h2>Certifications</h2>
-<div class="item tight"><div class="row"><span><b>Dell Agentic AI Foundations</b> — Dell Technologies</span><span class="when">Jul 2026</span></div></div>
-<div class="item tight"><div class="row"><span><b>Dell Prompt Engineering</b> — Dell Technologies</span><span class="when">Jun 2025</span></div></div>
+<div class="item tight"><div class="row"><span><b>Dell Agentic AI Foundations</b> - Dell Technologies</span><span class="when">Jul 2026</span></div></div>
+<div class="item tight"><div class="row"><span><b>Specialist Platform Engineer</b> - Dell Technologies</span><span class="when">Sep 2022</span></div></div>
 <p class="sub">Verifiable badges at credly.com/users/faustino-aguilar</p>
 
 <h2>Skills &amp; Open Source</h2>
-<p class="skills">Automation · Applied ML · Distributed Systems · Crystal · Linux · Homelab</p>
-<p><span class="sub">Open source:</span> crystal-windows-installer · ambrockets · crystal-broadlink · huffman · coscan · homelab-deploy</p>
+<p class="skills">Automation - Applied ML - Distributed Systems - Crystal - Linux - Homelab</p>
+<p><span class="sub">Open source:</span> <span class="nw">ssbcv</span> - <span class="nw">netanim-web</span> - <span class="nw">vscode-crystal-lang</span> - <span class="nw">vscode-javac-linter</span> - <span class="nw">sswws</span></p>
 </main>
 </body>
 </html>

@@ -5,68 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Faustino Aguilar | CV</title>
 <link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-@page { size: Letter; margin: 0.55in 0.75in; }
+@page { size: Letter; margin: 0.5in 0.7in; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #eef1f4; color: #000; font: 10.5pt/1.25 "Times New Roman", "Liberation Serif", Tinos, serif; }
-.page { max-width: 8.5in; margin: 24px auto; padding: 0.7in 0.8in; background: #fff; box-shadow: 0 2px 18px rgb(0 0 0 / .12); }
+body { margin: 0; background: #eef1f4; color: #111; font: 9.5pt/1.4 Inter, "Helvetica Neue", Arial, sans-serif; font-feature-settings: "cv11", "ss01"; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { max-width: 8.5in; margin: 24px auto; padding: 0.6in 0.7in; background: #fff; box-shadow: 0 2px 18px rgb(0 0 0 / .12); }
 .tools { max-width: 8.5in; margin: 20px auto 0; display: flex; justify-content: space-between; font: 14px system-ui, sans-serif; padding: 0 4px; }
 .tools a { color: #0b3a6b; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; border-bottom: 1px solid transparent; }
 .tools a:hover { border-bottom-color: currentColor; }
-h1 { margin: 0; text-align: center; font-size: 20pt; font-weight: 700; letter-spacing: .02em; }
-.contact { text-align: center; margin: 4px 0 12px; font-size: 10.5pt; }
-.contact a { color: inherit; text-decoration: none; }
-h2 { margin: 10px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #000; font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
-.row { display: flex; justify-content: space-between; gap: 16px; }
-.row b { font-weight: 700; } .row i { font-style: italic; } .row span:last-child { white-space: nowrap; }
-.item { margin-bottom: 7px; break-inside: avoid; }
-ul { margin: 2px 0 0; padding-left: 18px; } li { margin: 1px 0; }
+a { color: inherit; text-decoration: none; }
+header { padding-bottom: 12px; border-bottom: 2.5px solid #111; margin-bottom: 4px; }
+h1 { margin: 0; font-size: 21pt; font-weight: 700; letter-spacing: -.025em; line-height: 1.15; }
+.role { margin: 3px 0 0; color: #444; font-size: 10pt; }
+.contact { margin: 4px 0 0; color: #666; }
+.contact span { margin: 0 .45em; color: #999; }
+h2 { break-after: avoid; margin: 13px 0 7px; padding-bottom: 4px; border-bottom: 1px solid #cfcfcf; color: #444; font-size: 7.6pt; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; }
+.item { margin-bottom: 9px; break-inside: avoid; }
+.item.tight { margin-bottom: 4px; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.row b { font-weight: 600; color: #000; }
+.row .when { color: #666; white-space: nowrap; }
+.sub { color: #555; }
+ul { margin: 3px 0 0; padding-left: 16px; } li { margin: 1px 0; padding-left: 2px; } li::marker { color: #555; }
 p { margin: 0 0 4px; }
+.skills { color: #333; }
 @media print { body { background: #fff; } .page { margin: 0; padding: 0; box-shadow: none; max-width: none; } .tools { display: none; } }
-@media (max-width: 700px) { .page { padding: 24px 18px; margin: 12px 0; } .row { flex-direction: column; gap: 0; } .row span:last-child { white-space: normal; } }
+@media (max-width: 700px) { .page { padding: 24px 18px; margin: 12px 0; } .row { flex-direction: column; gap: 0; } }
 </style>
 </head>
 <body>
 <div class="tools"><a href="./"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back to site</span></a><a href="cv.pdf" download="faustino-aguilar-cv.pdf"><span>Download PDF</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a></div>
 <main class="page">
+<header>
 <h1>Faustino Aguilar</h1>
-<p class="contact">Panamá City, Panamá · <a href="https://faustinoaq.github.io">faustinoaq.github.io</a> · <a href="https://www.linkedin.com/in/faustinoaq/">linkedin.com/in/faustinoaq</a> · <a href="https://github.com/faustinoaq">github.com/faustinoaq</a></p>
+<p class="role">Senior Software Engineer · Founder, Voypalante</p>
+<p class="contact">Panamá City, Panamá<span>·</span><a href="https://faustinoaq.github.io">faustinoaq.github.io</a><span>·</span><a href="https://www.linkedin.com/in/faustinoaq/">linkedin.com/in/faustinoaq</a><span>·</span><a href="https://github.com/faustinoaq">github.com/faustinoaq</a></p>
+</header>
 
-<h2>Summary</h2>
+<h2>Professional Summary</h2>
 <p>Senior Software Engineer with a passion for software engineering, distributed systems and how complex systems work. Building automation and ML integrations for marketing operations. Founder of Voypalante and creator of Sello, a private, encrypted journal for Android, iPhone and the web.</p>
 
-<h2>Experience</h2>
-<div class="item"><div class="row"><span><b>Dell Technologies</b>, Remote</span><span>Dec 2019 – Present</span></div>
-<div class="row"><span><i>Senior Software Engineer</i></span></div>
+<h2>Professional Experience</h2>
+<div class="item"><div class="row"><b>Senior Software Engineer</b><span class="when">Dec 2019 – Present</span></div>
+<div class="sub">Dell Technologies — Remote</div>
 <ul><li>Build software and ML solutions that automate workflows and drive business value.</li><li>Automation and ML integrations for marketing operations.</li></ul></div>
-<div class="item"><div class="row"><span><b>Voypalante</b>, Panamá</span><span>2022 – Present</span></div>
-<div class="row"><span><i>Founder and Developer</i></span></div>
+<div class="item"><div class="row"><b>Founder and Developer</b><span class="when">2022 – Present</span></div>
+<div class="sub">Voypalante — Panamá</div>
 <ul><li>Build and ship Sello, a private, encrypted journal, as a single developer across Android, iPhone and web, with coding agents.</li><li>Run Linux courses at moodle.voypalante.com.</li></ul></div>
-<div class="item"><div class="row"><span><b>Canal de Panamá</b>, Panamá</span><span>Feb – Mar 2018</span></div>
-<div class="row"><span><i>Software Engineer Intern</i></span></div>
+<div class="item"><div class="row"><b>Software Engineer Intern</b><span class="when">Feb – Mar 2018</span></div>
+<div class="sub">Canal de Panamá — Panamá</div>
 <ul><li>Developed and supported software to improve internal operations.</li></ul></div>
 
 <h2>Education</h2>
-<div class="item"><div class="row"><span><b>University of Illinois Urbana-Champaign</b></span><span>May 2023 – Aug 2025</span></div>
-<div class="row"><span><i>Research in Software Engineering</i></span></div>
+<div class="item"><div class="row"><b>Research in Software Engineering</b><span class="when">May 2023 – Aug 2025</span></div>
+<div class="sub">University of Illinois Urbana-Champaign</div>
 <ul><li>Published conference papers at ISCME ’23 and ACM ’24.</li></ul></div>
-<div class="item"><div class="row"><span><b>Universidad de Panamá</b></span><span>2012 – 2017</span></div>
-<div class="row"><span><i>Computer Engineering</i></span></div></div>
+<div class="item"><div class="row"><b>Computer Engineering</b><span class="when">2012 – 2017</span></div>
+<div class="sub">Universidad de Panamá</div></div>
 
 <h2>Talks &amp; Teaching</h2>
-<div class="item"><div class="row"><span><b>Spec, agente, prueba, deploy: un solo dev, 3 plataformas</b>. AmalIA Conf, Panamá</span><span>Nov 2026</span></div></div>
-<div class="item"><div class="row"><span><b>AI for business</b>. Dell Technologies workshop for media, Panamá</span><span>Apr 2024</span></div></div>
-<div class="item"><div class="row"><span><b>Linux courses</b>. Voypalante Moodle, UP Veraguas</span><span>Feb 2023</span></div></div>
-<div class="item"><div class="row"><span><b>Developing a Framework with People from Around the World</b>. Linux Week, FLOSS-Pa, UP Campus</span><span>Oct 2018</span></div></div>
-<div class="item"><div class="row"><span><b>Distros Linux: ¿hay vida más allá de Ubuntu?</b>. FLISoL, UTP La Chorrera</span><span>Apr 2016</span></div></div>
+<div class="item tight"><div class="row"><span><b>Spec, agente, prueba, deploy: un solo dev, 3 plataformas</b> <span class="sub">— AmalIA Conf, Panamá</span></span><span class="when">Nov 2026</span></div></div>
+<div class="item tight"><div class="row"><span><b>AI for business</b> <span class="sub">— Dell Technologies workshop for media, Panamá</span></span><span class="when">Apr 2024</span></div></div>
+<div class="item tight"><div class="row"><span><b>Linux courses</b> <span class="sub">— Voypalante Moodle, UP Veraguas</span></span><span class="when">Feb 2023</span></div></div>
+<div class="item tight"><div class="row"><span><b>Developing a Framework with People from Around the World</b> <span class="sub">— Linux Week, FLOSS-Pa, UP Campus</span></span><span class="when">Oct 2018</span></div></div>
+<div class="item tight"><div class="row"><span><b>Distros Linux: ¿hay vida más allá de Ubuntu?</b> <span class="sub">— FLISoL, UTP La Chorrera</span></span><span class="when">Apr 2016</span></div></div>
 
 <h2>Certifications</h2>
-<div class="item"><div class="row"><span><b>Dell Agentic AI Foundations</b>, Dell Technologies</span><span>Jul 2026</span></div></div>
-<div class="item"><div class="row"><span><b>Dell Prompt Engineering</b>, Dell Technologies</span><span>Jun 2025</span></div></div>
-<p>Verifiable badges: credly.com/users/faustino-aguilar</p>
+<div class="item tight"><div class="row"><span><b>Dell Agentic AI Foundations</b> — Dell Technologies</span><span class="when">Jul 2026</span></div></div>
+<div class="item tight"><div class="row"><span><b>Dell Prompt Engineering</b> — Dell Technologies</span><span class="when">Jun 2025</span></div></div>
+<p class="sub">Verifiable badges at credly.com/users/faustino-aguilar</p>
 
-<h2>Open Source &amp; Skills</h2>
-<ul><li>Open source: crystal-windows-installer, ambrockets, crystal-broadlink, huffman, coscan, homelab-deploy (github.com/faustinoaq).</li><li>Focus: automation, applied ML, distributed systems, Crystal, Linux, homelab.</li></ul>
+<h2>Skills &amp; Open Source</h2>
+<p class="skills">Automation · Applied ML · Distributed Systems · Crystal · Linux · Homelab</p>
+<p><span class="sub">Open source:</span> crystal-windows-installer · ambrockets · crystal-broadlink · huffman · coscan · homelab-deploy</p>
 </main>
 </body>
 </html>
